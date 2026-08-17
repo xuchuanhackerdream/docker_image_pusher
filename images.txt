@@ -18,4 +18,4 @@
 #elasticsearch:8.11.0
 #kibana:8.11.0
 #registry:2.8
-eclipse-temurin:17-jre-ubi9-minimal
+eclipse-temurin:8-jre-ubi10-minimal
