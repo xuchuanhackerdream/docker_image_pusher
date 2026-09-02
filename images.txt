@@ -20,4 +20,4 @@
 #registry:2.8
 #eclipse-temurin:8-jre-ubi10-minimal
 #jenkins/jenkins:lts-jdk17
-jenkins/jenkins:2.190.3
+jenkins/jenkins:2.192
